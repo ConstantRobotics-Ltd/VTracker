@@ -1046,7 +1046,7 @@ Only the fields listed in the **JSON_READABLE** macro of [VTrackerParams class](
 
 ## Build stand alone
 
-The **VTracker** repository does not contain sub-repositories. The libraries **VTracker** depends on (**Frame** and **ConfigReader**) must be cloned into the same folder as **VTracker**. The folder structure must be:
+The **VTracker** repository does not contain sub-repositories. The libraries **VTracker** depends on (**Frame** and **ConfigReader**) must be placed in the same folder as **VTracker**: copy their folders, for example from the folder **modules** of the RapidPixel SDK. The folder structure must be:
 
 ```bash
 <work folder>
@@ -1055,12 +1055,9 @@ The **VTracker** repository does not contain sub-repositories. The libraries **V
     ConfigReader
 ```
 
-Typical commands to build **VTracker** library, the test application and the example (use the URLs of the repositories provided to you):
+Typical commands to build **VTracker** library, the test application and the example:
 
 ```bash
-git clone <VTracker repository URL>
-git clone <Frame repository URL>
-git clone <ConfigReader repository URL>
 cd VTracker
 mkdir build
 cd build
@@ -1098,16 +1095,7 @@ src
     yourLib.cpp
 ```
 
-You can add repositories **VTracker**, **Frame** and **ConfigReader** as sub-repositories by commands (use the URLs of the repositories provided to you):
-
-```bash
-cd <your repository folder>
-git submodule add <Frame repository URL> 3rdparty/Frame
-git submodule add <ConfigReader repository URL> 3rdparty/ConfigReader
-git submodule add <VTracker repository URL> 3rdparty/VTracker
-```
-
-New structure of your repository:
+Create folder **3rdparty** in your repository and copy the folders of the libraries **Frame**, **ConfigReader** and **VTracker** there (for example from the folder **modules** of the RapidPixel SDK). New structure of your repository:
 
 ```bash
 CMakeLists.txt
