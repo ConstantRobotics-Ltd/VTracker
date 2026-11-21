@@ -4,7 +4,7 @@
 
 # **VTracker interface C++ library**
 
-**v1.4.6**
+**v1.4.7**
 
 
 
@@ -71,6 +71,7 @@
 | 1.4.4   | 06.07.2024   | - CMake updated.<br />- Submodules updated.                  |
 | 1.4.5   | 28.09.2026   | - Submodules updated.<br />- Compiler warnings fixed.        |
 | 1.4.6   | 15.10.2026   | - Sub-repositories (Frame, ConfigReader) removed.<br />- Hardening options of the compilers and the linkers added.<br />- **Fixed:** decodeCommand(...) returned 0 (command decoded) for a command of wrong size.<br />- **Security:** decodeCommand(...) accepts only exact sizes (11 or 19 bytes) and known IDs, decode(...) of VTrackerParams does not change the object if the data is invalid, null pointers are rejected.<br />- Tests extended (invalid data, damaged data, JSON), example of video tracker rewritten (validation of values, thread safety, decodeAndExecuteCommand(...) implemented).<br />- Documentation and code comments updated. |
+| 1.4.7   | 21.11.2026   | - CMake: hardening flags are checked with -Werror, the build with Clang 15 for AArch64 has no warnings. |
 
 
 
@@ -236,7 +237,7 @@ std::cout << "VTracker class version: " << VTracker::getVersion() << std::endl;
 Console output:
 
 ```bash
-VTracker class version: 1.4.6
+VTracker class version: 1.4.7
 ```
 
 
